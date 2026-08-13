@@ -8,6 +8,10 @@ Route::get('/', function () {
     return view('welcome');
 });
 
+Route::get('/conversation', function () {
+    return view('conversation');
+})->name('conversation');
+
 Route::get('/dashboard', function () {
     return redirect()->route('inventory.index');
 })->middleware(['auth', 'verified'])->name('dashboard');

@@ -105,7 +105,8 @@
         </main>
 
         <footer class="max-w-3xl mx-auto px-6 pb-10 text-center text-xs text-[#706f6c] dark:text-[#A1A09A]">
-            {{ config('app.name') }} &middot; built on Laravel
+            {{ config('app.name') }} &middot; built on Laravel &middot;
+            <a href="{{ route('conversation') }}" class="underline hover:text-[#1b1b18] dark:hover:text-white transition">how it was built</a>
         </footer>
 
     </body>
